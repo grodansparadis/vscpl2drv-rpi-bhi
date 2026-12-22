@@ -14,6 +14,7 @@
 #include <math.h>
 #include <stdint.h>
 #include <stdio.h>
+#include <limits.h>
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
@@ -364,7 +365,15 @@ main(int argc, char *argv[])
     return 2;
   }
 
-  // The firmware folder: links to Bosch's firmware folders
+  // The firmware folder: links to Bosch's firmware folders. The links need
+  // their full paths.
+  char fw260[PATH_MAX], fw360[PATH_MAX];
+  if ((NULL == realpath(argv[2], fw260)) || (NULL == realpath(argv[3], fw360))) {
+    fprintf(stderr, "The firmware folders %s and %s are not there\n", argv[2], argv[3]);
+    return 2;
+  }
+  argv[2]     = fw260;
+  argv[3]     = fw360;
   char tmpl[] = "/tmp/test-rpi-bhi-XXXXXX";
   if (NULL == mkdtemp(tmpl)) {
     fprintf(stderr, "Failed to make a temporary folder\n");
