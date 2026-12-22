@@ -1,0 +1,121 @@
+{
+    "debug": false,
+    "write": false,
+    "rx-filter": "0,0,0,-,0,0,0,-",
+    "max-queue-size": 32000,
+    "interval": 60,
+    "vscp-class": 10,
+    "coding": "float",
+    "temperature-unit": "C",
+    "angle-unit": "degree",
+    "angular-rate-unit": "rpm",
+    "index": 0,
+    "zone": 0,
+    "subzone": 0,
+    "temperature-correction": 0.0,
+    "firmware": "",
+    "firmware-folder": "",
+    "rate": 25.0,
+    "accelerometer-range": 0,
+    "gyroscope-range": 0,
+    "acceleration": "total",
+    "declination": 0.0,
+    "spi-speed": 4000000,
+    "autodetect": true,
+    "autodetect-devices": [],
+    "report-errors": true,
+    "measurements": {
+        "acceleration-x": {
+            "enable": true,
+            "index": 0,
+            "guid-id": -1
+        },
+        "acceleration-y": {
+            "enable": true,
+            "index": 1,
+            "guid-id": -1
+        },
+        "acceleration-z": {
+            "enable": true,
+            "index": 2,
+            "guid-id": -1
+        },
+        "angular-rate-x": {
+            "enable": true,
+            "index": 0,
+            "guid-id": -1
+        },
+        "angular-rate-y": {
+            "enable": true,
+            "index": 1,
+            "guid-id": -1
+        },
+        "angular-rate-z": {
+            "enable": true,
+            "index": 2,
+            "guid-id": -1
+        },
+        "flux-density-x": {
+            "enable": true,
+            "index": 0,
+            "guid-id": -1
+        },
+        "flux-density-y": {
+            "enable": true,
+            "index": 1,
+            "guid-id": -1
+        },
+        "flux-density-z": {
+            "enable": true,
+            "index": 2,
+            "guid-id": -1
+        },
+        "pitch": {
+            "enable": true,
+            "index": 3,
+            "guid-id": -1
+        },
+        "roll": {
+            "enable": true,
+            "index": 4,
+            "guid-id": -1
+        },
+        "heading": {
+            "enable": true,
+            "index": 5,
+            "guid-id": -1
+        },
+        "temperature": {
+            "enable": true,
+            "index": 6,
+            "guid-id": -1
+        },
+        "pressure": {
+            "enable": true,
+            "index": 7,
+            "guid-id": -1
+        },
+        "humidity": {
+            "enable": true,
+            "index": 7,
+            "guid-id": -1
+        },
+        "gas": {
+            "enable": true,
+            "index": 7,
+            "guid-id": -1
+        }
+    },
+    "sensors": [],
+    "logging": {
+        "console-enable-log": false,
+        "console-log-level": "info",
+        "console-pattern": "[vscpl2drv-rpi-bhi %c] [%^%l%$] %v",
+        "file-enable-log": true,
+        "file-log-level": "info",
+        "file-pattern": "[vscpl2drv-rpi-bhi %c] [%^%l%$] %v",
+        "file-path": "/var/log/vscp/vscpl2drv-rpi-bhi.log",
+        "file-max-size": 5242880,
+        "file-max-files": 7
+    }
+}
