@@ -29,11 +29,11 @@
     MINOR is the release month,
     PATCH is the patch number.
 */
-#define VSCPL2DRV_RPI_BHI_MAJOR_VERSION 2026
-#define VSCPL2DRV_RPI_BHI_MINOR_VERSION 12
-#define VSCPL2DRV_RPI_BHI_PATCH_VERSION 6
+#define VSCPL2DRV_RPI_BHI_MAJOR_VERSION 2027
+#define VSCPL2DRV_RPI_BHI_MINOR_VERSION 1
+#define VSCPL2DRV_RPI_BHI_PATCH_VERSION 1
 
-#define VSCPL2DRV_RPI_BHI_DISPLAY_VERSION "2026.12.6"
+#define VSCPL2DRV_RPI_BHI_DISPLAY_VERSION "2027.1.1"
 
 #define VSCPL2DRV_RPI_BHI_COPYRIGHT                                                                                    \
   "Copyright (C) 2000-2027 Ake Hedman and contributors, the VSCP project, "                                            \
